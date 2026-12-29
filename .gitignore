@@ -14,5 +14,4 @@ env/
 venv/
 .venv/
 
-# .specify/
-.windsurf/
+AGENTS.md
