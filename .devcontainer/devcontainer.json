@@ -22,13 +22,13 @@
   "remoteUser": "vscode",
   "mounts": [
     {
-      "source": "/home/sds-smith/.ssh",
+      "source": "${localEnv:HOME}/.ssh",
       "target": "/home/vscode/.ssh",
       "type": "bind",
       "consistency": "cached"
     },
     {
-      "source": "/home/sds-smith/.codeium",
+      "source": "${localEnv:HOME}/.codeium",
       "target": "/home/vscode/.codeium",
       "type": "bind",
       "consistency": "cached"
