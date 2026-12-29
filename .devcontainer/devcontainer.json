@@ -1,5 +1,5 @@
 {
-  "name": "Windsurf Remote Pi - Brand",
+  "name": "Remote Host - html_portfolio",
   "build": {
     "dockerfile": "../../../infra/base-images/windsurf-pi/Dockerfile.base",
     "context": "../../../"
